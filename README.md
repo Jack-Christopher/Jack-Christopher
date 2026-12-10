@@ -66,17 +66,11 @@ Ask me about Spring Boot services, React Query, and MySQL.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,react,typescript,javascript,mysql&theme=dark&perline=7">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,typescript,javascript,mysql&theme=light&perline=7" alt="Java, Spring Boot, Hibernate, React, TypeScript, JavaScript, MySQL" height="48">
-</picture>
+![Java, Spring Boot, Hibernate, React, TypeScript, JavaScript, MySQL](https://skillicons.dev/icons?i=java,spring,hibernate,react,typescript,javascript,mysql&theme=light&perline=7#gh-light-mode-only)
+![Java, Spring Boot, Hibernate, React, TypeScript, JavaScript, MySQL](https://skillicons.dev/icons?i=java,spring,hibernate,react,typescript,javascript,mysql&theme=dark&perline=7#gh-dark-mode-only)
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,redis,docker,nodejs,materialui,python,php,laravel&theme=dark&perline=8">
-  <img src="https://skillicons.dev/icons?i=kafka,redis,docker,nodejs,materialui,python,php,laravel&theme=light&perline=8" alt="Kafka, Redis, Docker, Node.js, Material UI, Python, PHP, Laravel" height="48">
-</picture>
+![Kafka, Redis, Docker, Node.js, Material UI, Python, PHP, Laravel](https://skillicons.dev/icons?i=kafka,redis,docker,nodejs,materialui,python,php,laravel&theme=light&perline=8#gh-light-mode-only)
+![Kafka, Redis, Docker, Node.js, Material UI, Python, PHP, Laravel](https://skillicons.dev/icons?i=kafka,redis,docker,nodejs,materialui,python,php,laravel&theme=dark&perline=8#gh-dark-mode-only)
 
 </div>
 
