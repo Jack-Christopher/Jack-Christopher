@@ -79,7 +79,6 @@ Day to day I work in Java, Spring Boot, and React with TypeScript.
 <div align="center">
 
 <img width="420" alt="Most used languages on public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jack-Christopher&layout=compact&langs_count=6&hide=c,c%2B%2B,jupyter%20notebook,scss,blade,html&theme=default#gh-light-mode-only">
-<img width="420" alt="Most used languages on public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jack-Christopher&layout=compact&langs_count=6&hide=c,c%2B%2B,jupyter%20notebook,scss,blade,html&theme=dark#gh-dark-mode-only">
 
 </div>
 
