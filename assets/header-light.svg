@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Jack Christopher</title>
+  <desc id="desc">Full-stack engineer. Three years on production SaaS. Java, Spring Boot, and React. Arequipa, Peru.</desc>
+  <rect width="1200" height="200" rx="16" fill="#f6f3ec"/>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="16" fill="none" stroke="#e3dcd0"/>
+  <text x="44" y="78" fill="#1c1915" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="600">Jack Christopher</text>
+  <rect x="46" y="98" width="56" height="3" fill="#9a7340"/>
+  <text x="44" y="136" fill="#3f3a33" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Full-stack engineer · 3 years on production SaaS</text>
+  <text x="44" y="168" fill="#6d655b" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Arequipa, Peru   ·   Java   ·   Spring Boot   ·   React</text>
+  <text x="1156" y="168" fill="#9a7340" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="end">Open to SaaS roles</text>
+</svg>
