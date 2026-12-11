@@ -88,4 +88,4 @@ Repository history drives this chart. It counts public code, so it lags behind t
 
 Open to full-stack roles on production SaaS.
 
-[jackchristopherhuaihuahuayhua@gmail.com](mailto:jackchristopherhuaihuahuayhua@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jack-christopher-huaihua-huayhua)
+[Portfolio](https://portfolio.jackchristopherhuaihuahuayhua.workers.dev) · [jackchristopherhuaihuahuayhua@gmail.com](mailto:jackchristopherhuaihuahuayhua@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jack-christopher-huaihua-huayhua)
